@@ -1,0 +1,71 @@
+menu " A/D configuration"
+
+    config ADC_CHANNEL_NUM
+    int "Number of ADC Channels"
+    range 2 6
+    default 2
+    help
+        number of analog channels to use.
+
+    config T0_MIN
+    int "T0 min Celsius"
+    range 10 20 
+    default 15 
+    help
+        t0 minimum value in Celcius
+
+    config T0_MAX
+    int "T0 min Celsius"
+    range 20 30
+    default 20 
+    help
+        t0 maximum value in Celcius
+
+    config T1_MIN
+    int "T1 min Celsius"
+    range 20 30
+    default 22
+    help
+        t1 minimum value in Celcius
+
+
+    config T1_MAX
+    int "T1 max Celsius"
+    range 30 40 
+    default 32 
+    help
+        t1 maximum value in Celcius
+        
+   
+
+
+     config Tf_min
+    int "Tf Celsius min"
+    range 0 60
+    default 30
+    help
+        tf min  value in Celcius
+
+    config Tb_min
+    int "Tb min Celsius"
+    range 0 60
+    default 30
+    help
+        tb min   value in Celcius
+
+  config Tf_max
+    int "Tf Celsius"
+    range 40 100
+    default 70
+    help
+        tf  value in Celcius
+
+    config Tb_max
+    int "Tb Celsius"
+    range 40 100
+    default 70
+    help
+        tb  value in Celcius
+
+
+endmenu
